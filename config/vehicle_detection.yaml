@@ -1,0 +1,6 @@
+# Copy and set `path` to your own dataset folder.
+path: data/dataset
+train: images/train
+val: images/val
+nc: 2
+names: [car, motorcycle]

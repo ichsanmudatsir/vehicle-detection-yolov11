@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# Dataset, videos, weights and run outputs stay out of the repository
+data/
+runs*/
+*.pt
+*.pth
+*.onnx
+*.mp4
+*.avi
+*.jpg
+*.jpeg
+*.png
+results.csv
+results.json
