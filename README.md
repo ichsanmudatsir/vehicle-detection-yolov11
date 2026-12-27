@@ -61,7 +61,7 @@ Muhammad Abdillah Rahmat, Indrabayu, Arliyanti Nurdin, and A. Ichsan Mudatsir Lu
 
 ## Credits
 
-The notebook is adapted from [YOLOv8 Traffic Density Estimation](https://github.com/FarzadNekouee/YOLOv8_Traffic_Density_Estimation) by Farzad Nekouei (MIT License, see [`LICENSE-third-party.txt`](LICENSE-third-party.txt)). The main changes are the YOLOv11 model, the Makassar data with two classes, and the FPS measurement.
+The notebook is adapted from [YOLOv8 Traffic Density Estimation](https://github.com/FarzadNekouee/YOLOv8_Traffic_Density_Estimation) by Farzad Nekouei (MIT License, see [its license](third_party/yolov8-traffic-density-estimation/LICENSE.txt)). The main changes are the YOLOv11 model, the Makassar data with two classes, and the FPS measurement.
 
 ---
 
